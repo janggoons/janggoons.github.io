@@ -304,9 +304,14 @@
 
 - kind: conference
   year: 2026
+  type: conf-intl
+  cite: >-
+    <u>Jang, Y.</u>, &amp; Yoo, S.* (2026). Designing AI Ethics Dilemma Scenarios: A Principle–Stakeholder Mapping Framework for Transparency and Accountability. <em>ICICPE 2026</em>, Chiang Mai, Thailand. (2026-08-20)
+- kind: conference
+  year: 2026
   type: conf
   cite: >-
-    <u>장윤재</u>, 유수진. (2026). 대학 교양 프로그래밍 수업에서 프로그래밍 불안이 학습지속의도에 미치는 영향: 프로그래밍 회복탄력성의 매개효과를 중심으로. <em>제53회 한국컴퓨터종합학술대회</em>. (2026-06-24)
+    <u>장윤재</u>, 유수진*. (2026). 대학 교양 프로그래밍 수업에서 프로그래밍 불안이 학습지속의도에 미치는 영향: 프로그래밍 회복탄력성의 매개효과를 중심으로. <em>제53회 한국컴퓨터종합학술대회</em>. (2026-06-24)
 - kind: conference
   year: 2026
   type: conf
