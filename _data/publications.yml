@@ -26,6 +26,11 @@
 # 2026
 - kind: journal
   year: 2026
+  type: kci-c
+  cite: >-
+    <u>장윤재</u>, 김송희. (2026). (특집호) 고등학교 정보 교과 AI 디지털 교과서의 사용성 평가: 온라인 프로그래밍 교육 플랫폼과의 비교를 중심으로. <em>지능정보융합과 미래교육</em>. (게재 확정)
+- kind: journal
+  year: 2026
   selected: true
   theme_order: 2
   theme: "AI 교육 · AI 역량"
