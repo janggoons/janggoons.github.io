@@ -50,9 +50,17 @@ toc_sticky: true
 
 ## 학회 활동
 
+### 위원 활동
+
 - 한국컴퓨터교육학회 논문지편집위원회 위원 (2023.09 – 현재) [[링크]](https://kace.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidNewView.kci?guidSeq=000000000021&s_MenuId=MENU-000000000011000&s_tabId=1&accnId=AC0000000052)
 - 한국정보과학회 교육위원회 위원 (2024.01 – 현재) [[링크]](https://www.kiise.or.kr/academy/main/getContent.fa?content_no=6&MENU_ID=020600&dCode=0)
 - 지능소프트웨어교육연구소 편집위원회 및 연구윤리위원회 위원 (2024.01 – 현재) [[링크]](https://iseri.kr/kor/index.php?page_id=47)
+- 지능정보융합과 미래교육 편집위원 (2024 – 현재)
+
+### 학술대회 학술·조직위원회
+
+- 2027 한국컴퓨터교육학회 동계학술대회 학술위원 (우수논문 심사, 포스터 세션 좌장)
+- 2026 한국컴퓨터교육학회 하계학술대회 프로그램위원 (구두발표 세션 좌장)
 
 ## 수상
 
